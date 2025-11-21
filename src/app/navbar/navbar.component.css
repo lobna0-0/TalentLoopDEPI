@@ -1,0 +1,88 @@
+
+.nav{
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  width: 100%;
+  z-index: 20000;
+}
+.navbar{
+  margin-right: 6%;
+  background-color: transparent !important;
+  transition: background-color 0.3s ease-in-out;
+}
+.navbar-fixed{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 30000;
+  background-color: white;
+}
+.main-link {
+    font-weight: bolder;
+}
+@media (max-width: 768px) {
+  .show ul .post {
+    margin-bottom: 5px;
+}
+}
+@media (max-width: 768px) {
+  .show{
+    background-color: white;
+  }
+}
+@media (max-width: 426px) {
+    .show {
+        display: block;
+        background-color: white;
+        width: 300px;
+        height: 320px;
+        border-radius: 4px;
+        z-index: 20000;
+        padding: 10px;
+        transition: 0s !important;
+    }
+}
+
+.nav .container .collapse ul li {
+    margin-left: 10px;
+}
+
+.nav .navbar-brand {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav .nav-link.active {
+    color: var(--hover-main-color) !important;
+}
+
+.nav .nav-link:hover {
+    color: var(--hover-main-color);
+}
+
+.nav .nav-link.post {
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 1px solid var(--main-button-background-color);
+    background-color: var(--main-button-background-color);
+    border-radius: 4px;
+    color: white;
+}
+
+.nav .nav-link.active.post,
+.nav .nav-link.active.want {
+    color: white !important;
+}
+
+.nav .nav-link.want {
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 1px solid var(--sub-button-background-color);
+    background-color: var(--sub-button-background-color);
+    border-radius: 4px;
+    color: white;
+}
